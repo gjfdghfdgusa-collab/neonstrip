@@ -1,0 +1,58 @@
+{
+ "variants": {
+  "facing=down,axis=x": {
+   "model": "neonstrip:block/neon_strip_down_x"
+  },
+  "facing=down,axis=y": {
+   "model": "neonstrip:block/neon_strip_down_y"
+  },
+  "facing=down,axis=z": {
+   "model": "neonstrip:block/neon_strip_down_z"
+  },
+  "facing=up,axis=x": {
+   "model": "neonstrip:block/neon_strip_up_x"
+  },
+  "facing=up,axis=y": {
+   "model": "neonstrip:block/neon_strip_up_y"
+  },
+  "facing=up,axis=z": {
+   "model": "neonstrip:block/neon_strip_up_z"
+  },
+  "facing=north,axis=x": {
+   "model": "neonstrip:block/neon_strip_north_x"
+  },
+  "facing=north,axis=y": {
+   "model": "neonstrip:block/neon_strip_north_y"
+  },
+  "facing=north,axis=z": {
+   "model": "neonstrip:block/neon_strip_north_z"
+  },
+  "facing=south,axis=x": {
+   "model": "neonstrip:block/neon_strip_south_x"
+  },
+  "facing=south,axis=y": {
+   "model": "neonstrip:block/neon_strip_south_y"
+  },
+  "facing=south,axis=z": {
+   "model": "neonstrip:block/neon_strip_south_z"
+  },
+  "facing=west,axis=x": {
+   "model": "neonstrip:block/neon_strip_west_x"
+  },
+  "facing=west,axis=y": {
+   "model": "neonstrip:block/neon_strip_west_y"
+  },
+  "facing=west,axis=z": {
+   "model": "neonstrip:block/neon_strip_west_z"
+  },
+  "facing=east,axis=x": {
+   "model": "neonstrip:block/neon_strip_east_x"
+  },
+  "facing=east,axis=y": {
+   "model": "neonstrip:block/neon_strip_east_y"
+  },
+  "facing=east,axis=z": {
+   "model": "neonstrip:block/neon_strip_east_z"
+  }
+ }
+}

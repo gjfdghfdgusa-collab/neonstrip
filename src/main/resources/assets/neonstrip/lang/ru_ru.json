@@ -1,0 +1,16 @@
+{
+  "block.neonstrip.neon_strip": "Неоновая лента",
+  "item.neonstrip.neon_remote": "Пульт неона",
+  "tooltip.neonstrip.remote1": "Наведи на ленту и нажми ПКМ",
+  "tooltip.neonstrip.remote2": "Работает на расстоянии до 48 блоков",
+  "tooltip.neonstrip.strip": "ПКМ пустой рукой — повернуть ленту",
+  "message.neonstrip.aim": "Наведи пульт на неоновую ленту",
+  "gui.neonstrip.title": "Пульт неона",
+  "gui.neonstrip.red": "Красный",
+  "gui.neonstrip.green": "Зелёный",
+  "gui.neonstrip.blue": "Синий",
+  "gui.neonstrip.brightness": "Яркость",
+  "gui.neonstrip.group_on": "Соединённые ленты: ВКЛ",
+  "gui.neonstrip.group_off": "Соединённые ленты: ВЫКЛ (только эта)",
+  "gui.neonstrip.done": "Готово"
+}

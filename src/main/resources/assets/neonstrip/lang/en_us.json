@@ -1,0 +1,16 @@
+{
+  "block.neonstrip.neon_strip": "Neon Strip",
+  "item.neonstrip.neon_remote": "Neon Remote",
+  "tooltip.neonstrip.remote1": "Aim at a neon strip and right-click",
+  "tooltip.neonstrip.remote2": "Works from up to 48 blocks away",
+  "tooltip.neonstrip.strip": "Empty-hand right-click rotates it",
+  "message.neonstrip.aim": "Aim at a neon strip",
+  "gui.neonstrip.title": "Neon Remote",
+  "gui.neonstrip.red": "Red",
+  "gui.neonstrip.green": "Green",
+  "gui.neonstrip.blue": "Blue",
+  "gui.neonstrip.brightness": "Brightness",
+  "gui.neonstrip.group_on": "Connected strips: ON",
+  "gui.neonstrip.group_off": "Connected strips: OFF (this one only)",
+  "gui.neonstrip.done": "Done"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": ["GGG", "CRC"],
+  "key": {
+    "G": { "item": "minecraft:glowstone_dust" },
+    "C": { "item": "minecraft:copper_ingot" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "item": "neonstrip:neon_strip", "count": 6 }
+}

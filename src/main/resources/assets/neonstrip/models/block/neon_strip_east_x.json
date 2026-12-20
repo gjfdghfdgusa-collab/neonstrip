@@ -1,0 +1,48 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "strip": "neonstrip:block/strip",
+  "particle": "neonstrip:block/strip"
+ },
+ "elements": [
+  {
+   "from": [
+    15,
+    7,
+    7
+   ],
+   "to": [
+    16,
+    9,
+    9
+   ],
+   "shade": false,
+   "faces": {
+    "down": {
+     "texture": "#strip",
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#strip",
+     "tintindex": 0
+    },
+    "north": {
+     "texture": "#strip",
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#strip",
+     "tintindex": 0
+    },
+    "west": {
+     "texture": "#strip",
+     "tintindex": 0
+    },
+    "east": {
+     "texture": "#strip",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}
